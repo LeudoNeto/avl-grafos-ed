@@ -1,0 +1,13 @@
+Matriz de Adjacência:
+0 1 1 0 0 0
+1 0 0 1 1 0
+1 0 0 0 0 1
+0 1 0 0 0 0
+0 1 0 0 0 1
+0 0 1 0 1 0
+
+Busca em Largura (BFS) a partir do nó A:
+A B C D E F
+
+Busca em Profundidade (DFS) a partir do nó A:
+A B D E F C
